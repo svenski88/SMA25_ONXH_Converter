@@ -21,7 +21,7 @@ The app reads the **Geodetic Coordinates** table on the **Report** worksheet and
 Use the .NET 10 SDK on Windows. From the repository root, run:
 
 ```powershell
-dotnet publish .\src\Sma25GpxConverter\Sma25GpxConverter.csproj -c Release -r win-x64 --self-contained true -p:RestoreLockedMode=true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -p:DebugType=None -o .\artifacts\win-x64
+dotnet publish .\src\Sma25GpxConverter\Sma25GpxConverter.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -p:DebugType=None -o .\artifacts\win-x64
 ```
 
 Use the handoff ZIP to distribute the executable and its dependency notices. For a new build, package `artifacts\win-x64\SMA25 GPX Converter.exe` with the license and third-party notices from the Microsoft .NET and Windows Desktop runtime packs and the [ExcelDataReader license](https://github.com/ExcelDataReader/ExcelDataReader/blob/v3.9.0/LICENSE).
