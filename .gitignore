@@ -1,0 +1,10 @@
+bin/
+obj/
+artifacts/
+.vs/
+*.user
+*.suo
+
+# Survey reports and generated coordinates stay out of the source repository.
+*.xls
+*.gpx
